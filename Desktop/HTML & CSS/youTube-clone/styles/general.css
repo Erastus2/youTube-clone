@@ -1,0 +1,12 @@
+p{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: Robot,arial;
+}
+body{
+    margin: 0;
+    padding-top: 100px;
+    padding-left: 90px;
+    background-color: rgb(240, 236, 236);
+    padding-right: 24px;
+}
